@@ -1,0 +1,1 @@
+Welcome to the PhantomWarriors wiki. Here you learn about our divisions and stuff.
